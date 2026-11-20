@@ -2,6 +2,10 @@
 layout: secondary
 ---
 
+{% if page.logo %}
+<img src="{{ page.logo }}" alt="Project logo" width="300px" style="margin-top: 20px"/>
+{% endif %}
+
 <h1 id="item-title">Project: {{ page.title }}</h1>
 
 <span>{{ page.description }}</span><br/>
@@ -39,10 +43,11 @@ layout: secondary
 
 <ul class="fa-ul">
 {% for p in site.categories.publications %}
-	{% assign pprojects = p.projects | split: ' '  %}
-	{% if pprojects contains page.projid %}
-	<li><span class="fa-li"><i class="fas fa-book-open"></i></span><a href="{{ p.url }}">{{ p.title }}</a></li>
-	{% endif %}	
+	{% for pp in p.projects %}
+		{% if pp == page.projid %}
+			<li><span class="fa-li"><i class="fas fa-book-open"></i></span><a href="{{ p.url }}">{{ p.title }}</a></li>
+		{% endif %}
+	{% endfor %}
 {% endfor %}
 </ul>
 
@@ -51,10 +56,11 @@ layout: secondary
 
 <ul class="fa-ul">
 {% for p in site.categories.talks %}
-	{% assign pprojects = p.projects | split: ' '  %}
-	{% if pprojects contains page.projid %}
-	<li><span class="fa-li"><i class="fas fa-calendar-alt"></i></span><a href="{{ p.url }}">{{ p.title }}</a></li>
-	{% endif %}	
+	{% for pp in p.projects %}
+		{% if pp == page.projid %}
+			<li><span class="fa-li"><i class="fas fa-calendar-alt"></i></span><a href="{{ p.url }}">{{ p.title }}</a></li>
+		{% endif %}
+	{% endfor %}
 {% endfor %}
 </ul>
 

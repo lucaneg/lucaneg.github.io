@@ -15,7 +15,9 @@ authors:
   - Luca Negrini
   - Guruprerana Shabadi
   - Caterina Urban
-projects: lisa
+projects:
+  - lisa
+  - pylisa
 manuscript: "SOAP23.pdf"
 relatedtalk: "2023-06-17-soap-dataframes.md"
 relatedtalktitle: "Talk @ SOAP 2023"
@@ -23,7 +25,6 @@ confpage: "https://pldi23.sigplan.org/details/SOAP-2023-papers/1/Static-Analysis
 publishername: "ACM"
 publisherpage: "https://dl.acm.org/doi/10.1145/3589250.3596145"
 ---
-    
 
 ### Abstract
 

@@ -18,7 +18,9 @@ authors:
   - Teodors Lisovenko
   - Luca Olivieri
   - Pietro Ferrara
-projects: lisa
+projects:
+  - lisa
+  - jlisa
 manuscript: "TACAS26.pdf"
 relatedtalk: "2026-04-13-tacas-svcomp-jlisa.md"
 relatedtalktitle: "Talk @ TACAS 2026"

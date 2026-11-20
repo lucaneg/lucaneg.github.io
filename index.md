@@ -63,11 +63,7 @@ as a Researcher.
 {% assign pinned_prjs = site.pages | where: "project", true | where: "pinned", true %}
 {% assign unpinned_prjs = site.pages | where: "project", true | where: "pinned", false %}
 {% assign projectlist = pinned_prjs | concat: unpinned_prjs %}
-{% if pinned_prjs.size > 4 %}
 {% assign limit = pinned_prjs.size %}
-{% else %}
-{% assign limit = 4 %}
-{% endif %}
 
 <div class="project-box-wrapper">
 {% for p in projectlist limit: limit %}

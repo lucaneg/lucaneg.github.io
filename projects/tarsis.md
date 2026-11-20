@@ -1,7 +1,7 @@
 ---
 layout: project
 project: true
-pinned: true
+pinned: false
 projid: tarsis
 languages: Java
 title: "Tarsis"

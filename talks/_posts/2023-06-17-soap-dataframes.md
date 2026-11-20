@@ -10,7 +10,9 @@ tags:
 venue: "12th ACM SIGPLAN International Workshop on the State Of the Art in Program Analysis (SOAP 2023)"
 location: "Orlando FL USA (Virtual talk)"
 when: "June 17, 2023, 9:30 AM - 10:00 AM EST"
-projects: lisa
+projects:
+  - lisa
+  - pylisa
 relatedpub: "2023-06-17-soap-dataframes.md"
 relatedpubtitle: "Paper @ SOAP 2023"
 confpage: "https://pldi23.sigplan.org/details/SOAP-2023-papers/1/Static-Analysis-of-Data-Transformations-in-Jupyter-Notebooks"

@@ -10,7 +10,9 @@ venue: "32nd International Conference on Tools and Algorithms for the Constructi
 location: "Turin, Italy"
 when: "April 13, 2026, 17:00 AM - 17:05 PM CET"
 confpage: "https://etaps.org/2026/programme/programme-monday/"
-projects: lisa
+projects:
+  - lisa
+  - jlisa
 presentation: "TACAS26.pdf"
 relatedpub: "2026-04-13-tacas-svcomp-jlisa.md"
 relatedpubtitle: "Paper @ TACAS 2026"
